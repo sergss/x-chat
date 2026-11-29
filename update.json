@@ -1,9 +1,9 @@
 {
   "package": "ru.xchat.app",
-  "version": 32,
-  "name": "1.0.14-beta",
-  "url": "https://github.com/sergss/x-chat/releases/download/v1.0.14-beta/x-chat-1.0.14-beta-release.apk",
-  "sha256": "8f6a2dc9cd6952a7c2c03abeeeafd6464195e3fe64f707aab566fa09bafcddb4",
-  "bytes": 1996595,
-  "notes": "В окне загрузки обновления теперь показаны процент, скачанный объём и описание изменений. Загрузку можно отменить, а длительное ожидание сервера завершается сообщением об ошибке."
+  "version": 33,
+  "name": "1.0.15-beta",
+  "url": "https://github.com/sergss/x-chat/releases/download/v1.0.15-beta/x-chat-1.0.15-beta-release.apk",
+  "sha256": "7cafb87615dcffd4c5f6a065fec690dd8e229895080fa8f33a2724e6ec0174a2",
+  "bytes": 2002183,
+  "notes": "Полученные личные сообщения и уведомления больше не ждут фоновых сетевых операций. Добавлены восстановление зависшего соединения и подробная диагностика доставки."
 }
