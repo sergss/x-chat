@@ -1,9 +1,9 @@
 {
   "package": "ru.xchat.app",
-  "version": 31,
-  "name": "1.0.13-beta",
-  "url": "https://github.com/sergss/x-chat/releases/download/v1.0.13-beta/x-chat-1.0.13-beta-release.apk",
-  "sha256": "62b166d686273debd06252ab25145a1e32755aba3b334971c86ffa47157f493a",
-  "bytes": 1987635,
-  "notes": "Исправлены мелкие недостатки и внесены небольшие улучшения интерфейса."
+  "version": 32,
+  "name": "1.0.14-beta",
+  "url": "https://github.com/sergss/x-chat/releases/download/v1.0.14-beta/x-chat-1.0.14-beta-release.apk",
+  "sha256": "8f6a2dc9cd6952a7c2c03abeeeafd6464195e3fe64f707aab566fa09bafcddb4",
+  "bytes": 1996595,
+  "notes": "В окне загрузки обновления теперь показаны процент, скачанный объём и описание изменений. Загрузку можно отменить, а длительное ожидание сервера завершается сообщением об ошибке."
 }
