@@ -1,9 +1,9 @@
 {
   "package": "ru.xchat.app",
-  "version": 30,
-  "name": "1.0.12-beta",
-  "url": "https://github.com/sergss/x-chat/releases/download/v1.0.12-beta/x-chat-1.0.12-beta-release.apk",
-  "sha256": "b95775414b957c6f833b5ae2c557dfa84684f3bb314a5a0d8ae576f5217e2e4d",
-  "bytes": 1987195,
-  "notes": "Личные аудио- и видеозвонки с отметками в переписке, чаты, закрытые группы, фото, файлы и голосовые сообщения."
+  "version": 31,
+  "name": "1.0.13-beta",
+  "url": "https://github.com/sergss/x-chat/releases/download/v1.0.13-beta/x-chat-1.0.13-beta-release.apk",
+  "sha256": "62b166d686273debd06252ab25145a1e32755aba3b334971c86ffa47157f493a",
+  "bytes": 1987635,
+  "notes": "Исправлены мелкие недостатки и внесены небольшие улучшения интерфейса."
 }
