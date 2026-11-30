@@ -1,9 +1,9 @@
 {
   "package": "ru.xchat.app",
-  "version": 35,
-  "name": "1.0.17-beta",
-  "url": "https://github.com/sergss/x-chat/releases/download/v1.0.17-beta/x-chat-1.0.17-beta-release.apk",
-  "sha256": "2e3cd7a4b9131ad508c9224bd47dcb203ec89ee06d902f9949e7633cc33749fe",
-  "bytes": 2013403,
-  "notes": "После очистки личный чат можно удалить из списка, сохранив контакт. Архивную группу можно удалить вместе с её историей на этом телефоне. Вы сами выбираете, удалять ли скачанные файлы; общие файлы других переписок сохраняются."
+  "version": 36,
+  "name": "1.0.18-beta",
+  "url": "https://github.com/sergss/x-chat/releases/download/v1.0.18-beta/x-chat-1.0.18-beta-release.apk",
+  "sha256": "d5df37a0021cee72731f0c87663e7313da5e7016b9d77ce065ec0325d07fcbbc",
+  "bytes": 2013751,
+  "notes": "Исправлено зависание окна «Удаление переписки». Пустой чат теперь удаляется без ожидания ответа сервера и загрузки файлов из других переписок."
 }
