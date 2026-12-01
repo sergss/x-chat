@@ -1,9 +1,9 @@
 {
   "package": "ru.xchat.app",
-  "version": 37,
-  "name": "1.0.19-beta",
-  "url": "https://github.com/sergss/x-chat/releases/download/v1.0.19-beta/x-chat-1.0.19-beta-release.apk",
-  "sha256": "10731e45361d62733c1ad39f859a4910b0e2c47f995fdee65786f2a01babf1ec",
-  "bytes": 2014411,
-  "notes": "Фотографии и аватары больше не исчезают на мгновение при обновлении сообщений. Исправление действует в личных чатах, группах и списках переписок."
+  "version": 38,
+  "name": "1.0.20-beta",
+  "url": "https://github.com/sergss/x-chat/releases/download/v1.0.20-beta/x-chat-1.0.20-beta-release.apk",
+  "sha256": "75f68e65e81dd08be6031690913ec39558bc3df061074be8dd1b510a05250f1e",
+  "bytes": 2018767,
+  "notes": "Доработки связанные с функционалом голосований."
 }
