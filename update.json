@@ -1,9 +1,9 @@
 {
   "package": "ru.xchat.app",
-  "version": 38,
-  "name": "1.0.20-beta",
-  "url": "https://github.com/sergss/x-chat/releases/download/v1.0.20-beta/x-chat-1.0.20-beta-release.apk",
-  "sha256": "75f68e65e81dd08be6031690913ec39558bc3df061074be8dd1b510a05250f1e",
-  "bytes": 2018767,
-  "notes": "Доработки связанные с функционалом голосований."
+  "version": 39,
+  "name": "1.1.0-beta",
+  "url": "https://github.com/sergss/x-chat/releases/download/v1.1.0-beta/x-chat-1.1.0-beta-release.apk",
+  "sha256": "e24d5d6b337733ebaf8ca2a899ae4f337048e06ffa77def0ab0b29b9bd6b1a54",
+  "bytes": 1776491,
+  "notes": "Сообщения и звонки больше не требуют обмена ключами."
 }
